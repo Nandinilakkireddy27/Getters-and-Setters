@@ -1,0 +1,41 @@
+package gettersandsetters;
+
+import java.util.Scanner;
+
+public class EmployeeELC {
+
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		Employee e=new Employee();
+		
+		System.out.println("Enter the employee name: ");
+		String newname = sc.nextLine();
+	    e.setname(newname);
+	    e.getname();
+		
+		System.out.println("Enter the employee id: ");
+		int newid = sc.nextInt();
+		e.setid(newid);
+	    e.getid();
+		
+		System.out.println("Enter the employee salary: ");
+		int newsalary=sc.nextInt();
+		e.setsalary(newsalary);
+		e.getsalary();
+		sc.nextLine();
+		
+		System.out.println("Enter the employee dept: ");
+		String newdept=sc.nextLine();
+		e.setdept(newdept);
+		e.getdept();
+		
+    	System.out.println("\nEmployee Details:");
+	    System.out.println("Name: " + e.getname());
+	    System.out.println("ID: " + e.getid());
+	    System.out.println("Salary: " + e.getsalary());
+	    System.out.println("Dept: " + e.getdept());
+		sc.close();
+		
+	}
+
+}
