@@ -1,0 +1,33 @@
+package gettersandsetters;
+
+public class Employee {
+	private String name;
+	private int id;
+	private int salary;
+	private String dept;
+	public void setname(String newname) {
+		name=newname;
+	}
+	public String getname() {
+		return name;
+	}
+	public void setid(int newid) {
+		id=newid;
+	}
+	public int getid() {
+		return id;
+	}
+	public void setsalary(int newsalary) {
+		salary=newsalary;
+	}
+	public int getsalary() {
+		return salary;
+	}
+	public void setdept(String newdept) {
+		dept=newdept;
+	}
+	public String getdept() {
+		return dept;
+	}
+
+}
